@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>坦克大战 - HTML5 Canvas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hud">
+        <div class="hud__group">
+          <span class="label">分数</span>
+          <span id="score">0</span>
+        </div>
+        <div class="hud__group">
+          <span class="label">波次</span>
+          <span id="wave">1</span>
+        </div>
+        <div class="hud__group">
+          <span class="label">生命</span>
+          <span id="lives">3</span>
+        </div>
+        <div class="hud__group">
+          <span class="label">最高分</span>
+          <span id="highscore">0</span>
+        </div>
+        <div class="hud__actions">
+          <button id="startBtn">开始游戏</button>
+          <button id="pauseBtn">暂停</button>
+        </div>
+      </header>
+
+      <section class="canvas-wrapper">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        <div id="overlay" class="overlay hidden">
+          <div class="overlay__content">
+            <h1 id="overlayTitle">坦克大战</h1>
+            <p id="overlayMessage">点击“开始游戏”进入战场</p>
+            <ul>
+              <li>移动：WASD 或 ↑ ↓ ← →</li>
+              <li>旋转炮塔：鼠标位置</li>
+              <li>开火：鼠标左键 / 空格</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="instructions">
+        <h2>游戏说明</h2>
+        <p>
+          消灭一波又一波的敌方坦克，注意掩体和敌军炮火。通过击败敌人获取分数，
+          完成波次后敌人会变得更强。善用位移和射击节奏，守护基地！
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
+
